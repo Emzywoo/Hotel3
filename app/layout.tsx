@@ -7,14 +7,20 @@ import { SiteFooter } from "@/components/site-footer";
 import "./globals.css";
 import "./booking.css";
 
-const host = process.env.VERCEL_URL;
+const siteUrl = "https://hotel3-rosy.vercel.app";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(host ? `https://${host}` : "http://localhost:3000"),
+  metadataBase: new URL(siteUrl),
   title: { default: "TopView Hotel Asaba | Independent Website Proposal", template: "%s | TopView Hotel Asaba" },
   description: "Explore the independent website proposal for TopView Hotel Asaba. Find rooms, try a booking, or prepare an event enquiry.",
   robots: { index: false, follow: false },
-  openGraph: { siteName: "TopView Hotel Asaba", description: "Independent website proposal", type: "website", locale: "en_NG" },
+  openGraph: {
+    title: "TopView Hotel Asaba",
+    siteName: "TopView Hotel Asaba",
+    description: "Explore room options and try the event enquiry builder in this independent website proposal.",
+    type: "website",
+    locale: "en_NG",
+  },
   twitter: { card: "summary_large_image" },
 };
 
